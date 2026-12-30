@@ -1,3 +1,5 @@
+> **Historical — retired.** This repository is a frozen October 2026 snapshot and is no longer maintained. The current product is [TEHarness](https://github.com/ToolsEnabled/teharness) (v0.4.2), which bundles Fleet, ToolsEngine and Knowledge. Please use TEHarness instead of this repository.
+
 # ToolsEnabled Data
 
 ToolsEnabled Data (TE Data) is a local data workspace that runs on your computer. Connect CSV or TSV files (also gzip-compressed, or ZIP archives of them) to a project, and Claude can inspect them, interpret columns, run data checks, make transformed copies and build a saved table-and-chart layout with you. Your source files are never changed.
